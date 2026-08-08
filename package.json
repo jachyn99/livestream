@@ -1,0 +1,15 @@
+{
+  "name": "burntballs-lofi",
+  "version": "1.0.0",
+  "description": "Burntballs Lofi - a self-hosted synced lofi radio stream",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "music-metadata": "^7.14.0",
+    "ws": "^8.18.0"
+  }
+}
